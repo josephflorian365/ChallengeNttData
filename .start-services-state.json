@@ -1,0 +1,32 @@
+[
+    {
+        "ServiceName":  "Config Server",
+        "ServicePath":  "config-server",
+        "Port":  8888,
+        "ProcessId":  22164
+    },
+    {
+        "ServiceName":  "Eureka Server",
+        "ServicePath":  "eureka-server",
+        "Port":  8761,
+        "ProcessId":  8332
+    },
+    {
+        "ServiceName":  "Client Service",
+        "ServicePath":  "client-service",
+        "Port":  8081,
+        "ProcessId":  11400
+    },
+    {
+        "ServiceName":  "Product Service",
+        "ServicePath":  "product-service",
+        "Port":  8082,
+        "ProcessId":  22032
+    },
+    {
+        "ServiceName":  "API Gateway",
+        "ServicePath":  "gateway",
+        "Port":  8080,
+        "ProcessId":  22992
+    }
+]

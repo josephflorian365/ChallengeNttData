@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: client-service
+  config:
+    import: optional:configserver:http://localhost:8888
+
+logging:
+  level:
+    root: INFO
+    com.nttdata: INFO
+    org.springframework.cloud: WARN

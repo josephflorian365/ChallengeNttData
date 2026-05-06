@@ -1,0 +1,7 @@
+com\nttdata\clientservice\controller\ClientController.class
+com\nttdata\clientservice\exception\BusinessException.class
+com\nttdata\clientservice\repository\ClientRepositoryReactive.class
+com\nttdata\clientservice\exception\GlobalExceptionHandler.class
+com\nttdata\clientservice\service\ClientService.class
+com\nttdata\clientservice\ClientServiceApplication.class
+com\nttdata\clientservice\model\Client.class
